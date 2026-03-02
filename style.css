@@ -32,7 +32,7 @@
             padding: 0 20px;
         }
 
-        /* Header */
+    
         header {
             background: var(--primary);
             position: fixed;
@@ -102,7 +102,7 @@
             cursor: pointer;
         }
 
-        /* Hero Section */
+     
         .hero {
             background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.7)), url('images/front-photo.jpg') no-repeat center center/cover;
             height: 100vh;
@@ -150,7 +150,7 @@
             transform: translateY(-2px);
         }
 
-        /* Services */
+     
         .services {
             padding: 80px 0;
             background: var(--light);
@@ -213,7 +213,7 @@
             margin-top: 15px;
         }
 
-        /* About */
+
         .about {
             padding: 80px 0;
             background: var(--primary);
@@ -258,7 +258,7 @@
             font-size: 1.2rem;
         }
 
-        /* Gallery */
+
         .gallery {
             padding: 80px 0;
             background: var(--light);
@@ -288,7 +288,6 @@
             transform: scale(1.1);
         }
 
-        /* Testimonials */
         .testimonials {
             padding: 80px 0;
             background: var(--primary);
@@ -332,7 +331,7 @@
             margin-bottom: 5px;
         }
 
-        /* Contact */
+
         .contact {
             padding: 80px 0;
             background: var(--light);
@@ -358,8 +357,6 @@
             margin-bottom: 20px;
         }
 
-        /* Whatsapp link */
-/* Botão estilo WhatsApp */
         .contact-item.whatsapp a {
     display: relative;
     background: #d4af37;
@@ -372,7 +369,6 @@
     transition: background 0.3s ease;
         }
 
-/* Hover mais escuro */
         .contact-item.whatsapp a:hover {
             background: transparent;
             color: var(--secondary);
@@ -427,7 +423,6 @@
             resize: vertical;
         }
 
-        /* Footer */
         footer {
             background: var(--dark);
             color: var(--light);
@@ -470,7 +465,6 @@
             margin-top: 20px;
         }
 
-        /* Responsive */
         @media (max-width: 768px) {
             .header-content {
                 flex-direction: column;
@@ -501,3 +495,4 @@
                 grid-template-columns: 1fr;
             }
         }
+
