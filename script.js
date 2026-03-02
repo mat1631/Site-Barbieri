@@ -1,4 +1,4 @@
-        // Smooth scrolling for navigation links
+
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -12,7 +12,7 @@
             });
         });
 
-        // Mobile menu toggle
+        // menu mobile
         const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
         const navMenu = document.querySelector('.nav-menu');
         
@@ -29,4 +29,5 @@
                 this.reset();
             });
         } */
+
        
