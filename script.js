@@ -1,33 +1,25 @@
+﻿const menuButton = document.querySelector('.mobile-menu-btn');
+const menu = document.querySelector('#menu-principal');
 
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
+function setMenuOpen(open) {
+    menu.classList.toggle('is-open', open);
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+}
 
-        // menu mobile
-        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-        const navMenu = document.querySelector('.nav-menu');
-        
-        mobileMenuBtn.addEventListener('click', () => {
-            navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
-        });
+menuButton.addEventListener('click', () => {
+    setMenuOpen(!menu.classList.contains('is-open'));
+});
 
-        // mandar forms
-        /* const contactForm = document.querySelector('.contact-form form');
-        if (contactForm) {
-            contactForm.addEventListener('submit', function(e) {
-                e.preventDefault();
-                alert('Agendamento solicitado com sucesso! Entraremos em contato para confirmar.');
-                this.reset();
-            });
-        } */
+menu.addEventListener('click', event => {
+    if (event.target.closest('a')) setMenuOpen(false);
+});
 
-       
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.classList.contains('is-open')) {
+        setMenuOpen(false);
+        menuButton.focus();
+    }
+});
+
+window.matchMedia('(max-width: 768px)').addEventListener('change', () => setMenuOpen(false));
