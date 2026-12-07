@@ -144,7 +144,7 @@
             background: var(--secondary);
             color: var(--primary);
             text-decoration: none;
-            border-radius: 5px;
+            border-radius: 12px;
             font-weight: 600;
             text-transform: uppercase;
             letter-spacing: 1px;
@@ -193,14 +193,14 @@
         .service-card {
             background: white;
             padding: 30px;
-            border-radius: 10px;
+            border-radius: 16px;
             text-align: center;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.07);
             transition: transform 0.3s ease;
         }
 
         .service-card:hover {
-            transform: translateY(-10px);
+            transform: translateY(-3px);
         }
 
         .service-icon {
@@ -241,8 +241,8 @@
 
         .about-image img {
             width: 100%;
-            border-radius: 10px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.20);
         }
 
         .about-text h2 {
@@ -281,7 +281,7 @@
         .gallery-item {
             position: relative;
             overflow: hidden;
-            border-radius: 10px;
+            border-radius: 16px;
             height: 300px;
         }
 
@@ -325,7 +325,7 @@
         .testimonial-card {
             background: rgba(255,255,255,0.1);
             padding: 30px;
-            border-radius: 10px;
+            border-radius: 16px;
             backdrop-filter: blur(10px);
         }
 
@@ -370,7 +370,7 @@
             background: var(--primary);
             color: var(--light);
             padding: 40px;
-            border-radius: 10px;
+            border-radius: 16px;
             text-align: center;
         }
 
@@ -384,7 +384,7 @@
     background: #d4af37;
     color: white;       
     padding: 10px 20px;
-    border-radius: 8px;
+    border-radius: 12px;
     font-weight: bold;
     font-size: 1.1rem;
     text-decoration: none;
@@ -417,8 +417,8 @@
         .contact-form {
             background: white;
             padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.07);
         }
 
         .form-group {
@@ -479,6 +479,11 @@
 
         .social-links a:hover {
             color: var(--secondary);
+        }
+
+        .copyright a {
+            color: #fff;
+            text-underline-offset: 3px;
         }
 
         .copyright {
